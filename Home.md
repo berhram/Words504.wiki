@@ -1,0 +1,1 @@
+[Custom ktlint rules](https://github.com/berhram/oop-solid-rules)
