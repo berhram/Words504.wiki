@@ -1,3 +1,4 @@
 - [Custom ktlint rules](https://github.com/berhram/oop-solid-rules)
 - [Kanbanflow board](https://kanbanflow.com/board/2fPi37w) (members-only)
 - [Project desc.](https://t.me/c/1657626412/6)
+- [[Правила code review]]
