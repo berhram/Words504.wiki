@@ -3,3 +3,4 @@
 - [Project desc.](https://t.me/c/1657626412/6)
 - [[Правила code review]]
 - [[Видео по теме]]
+- [[Правила для Kanbanflow]]
