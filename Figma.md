@@ -1,0 +1,1 @@
+[Дизайн админ тулзы](https://www.figma.com/file/buWOFdfWzkk6JsxL0TSzC3/ADM-Tools-504?node-id=56-559&t=iuYiboPdmDP040o8-0)
