@@ -4,4 +4,5 @@
 - [[Правила code review]]
 - [[Видео по теме]]
 - [[Правила для Kanbanflow]]
-- [Дизайн админ тулзы figma](https://www.figma.com/file/buWOFdfWzkk6JsxL0TSzC3/ADM-Tools-504?node-id=56-559&t=iuYiboPdmDP040o8-0)
+- [Дизайн админ тулзы](https://www.figma.com/file/buWOFdfWzkk6JsxL0TSzC3/ADM-Tools-504?node-id=56-559&t=iuYiboPdmDP040o8-0)
+- [Дизайн выбор языка](https://www.figma.com/file/G8Ses5a3VTumH5ouP5ngSx/504-pr?node-id=53395-28453&t=2rvJD8E8ye6j6Ct2-0)
